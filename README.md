@@ -7,7 +7,7 @@ Development".
 
 ---
 
-## Temporary Notice about my website
+## Website Notice
 As of October 2026, [my website](https://bc100dev.net) is currently offline. It's
 more of a short-term thing and I will be doing a complete redesign. No, it's not
 permanent, but I hope that by the end of this year, I will bring the servers back
@@ -16,6 +16,17 @@ say that I let my provider delete the server, since I was paying for a server th
 I wasn't putting any maintenance on. But hey, it's peak unemployment anyway, since
 the job market is completely cooked. I just wonder, where the blame can be put on,
 which the tech definitely starts with A and has another word that starts with I...
+
+As of November 2026, [my website](https://bc100dev.net) is currently in the dormant
+stage. It's more of a time-based thing and I will be doing a complete redesign. No,
+it's not permanent (as per my website), but I hope that by Q2 2027, things kick off
+properly, especially when I get out of this peak unemployment that I've been stuck
+in since August, which during the crippling job market, it is hard to find a job. I
+just wonder, where the blame can be put on, which the tech definitely wants to
+accelerate, talks about its dangers but refuses to truly slow shit down, which it
+definitely starts with A and has another word that has an I in it... but hey, who
+am I to judge? Surely no decentralized orga would attack them, where things would
+actually start to slow things down, even if it's just my speculations now.
 
 ---
 
