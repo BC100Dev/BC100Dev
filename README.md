@@ -29,7 +29,9 @@ sacrificing the time for development. However, I do like challenges, so I am wil
 to explore my knowledge with Java, C++, C#, Python and Golang to the absolute levels.
 One of my current projects I decided to make for the community is
 [AnlinxOS](https://github.com/BC100Dev/AnlinxOS), where I decided to take in some
-inspiration for new components.
+inspiration for new components. As for BC100Dev as a whole, it is a registered sole
+proprietorship company, which may also elaborate further on my movement towards closed
+source projects.
 
 While I tend to use Java from time to time, Java will never die. Although I have
 moved completely to C++, I refuse to let that programming language die. Yes, I am
@@ -37,26 +39,38 @@ aware that my projects take a lot of time, but I don't want to rush things out
 into distribution, so that things aren't too rigged or something. I also use `cmake`
 to my absolute finest way possible.
 
+While I tend to go into C++ entirely, Java as a language will never die for me.
+Java as a language has been a language that I learned as my first programming language
+(Python being second, see [passworder](https://github.com/Jugendhackt/passworder) and
+[Camera Call Chaos](https://github.com/Jugendhackt/Camera-Call-Chaos)), I still tend
+to make Java projects, even if I don't consider open sourcing every bit of them. But
+hey, blame the open source people too, where everyone wants things open sourced,
+[even with force](https://github.com/morluto/rea). But hey, I also use CMake to my
+absolute finest way possible with CLion, which is also free.
+
 By the way... I use Arch Linux :skull:
 
 ---
 
 ## What do I do?
-I do Software Development for a current living. Currently, I am a trainee in Germany
-being at an age of 21, while also juggling a German dual-system apprenticeship (currently
-in the third year). I like to get creative with projects, so if something isn't inherently
+I do Software Development for a current living. Currently, I am an independent (and unemployed)
+Java/C++/Go/C# software developer with frontend and backend experience, while currently
+being at an age of 22. I like to get creative with projects, so if something isn't inherently
 in a way that I like or want to expand, I just do what I seek for, especially in the Desktop
-space. Yes, I also moved from Android app dev to Desktop application development because of
-Google. Haven't heard the news yet? Then look up AOSP enshittification, Google installing 2
-apps for "security" (while being installed **without user consent**), along with them
-cracking down on custom ROMs and sideloading.
+space. Considering that I usually do Desktop application development, I am doing Android app
+development occassionally (no, I am not applying for the Android Developer Verifier, something
+that Google is enforcing). On the side, I also like going down the rabbit hole of breaking
+my phones apart, rooting them, experimenting with Android devices (*cough* soft bricking) and
+putting custom ROMs on them.
 
-Even though I do Software development as a part of my apprenticeship job, I like to make
-my own things outside of the job time. Malicious software also intrigue me, since I like
-a part of Cybersecurity and the understanding of how a software actually runs... even
-though I like `strings` and `grep` because you can fetch out literally everything without
-a hassle with tools like Ghidra. Even though that software like these intrigue me, I
-prefer Security and Privacy more.
+Even though I do Software development, I also like conduct self-tested SE (Social
+Engineering) and isolated Malware projects, which allows me to gain more knowledge,
+how they work underneath and how extremely fast certain malicious software can be.
+No, I do not conduct shit without permission, as I prefer doing work under contracts,
+hence my part in Cybersecurity. I am also gaining experience with Ghidra too, since I
+am also reverse engineering literally an old Android device in an attempt to unlock
+its bootloader (and trying to fix it because I broke SBL/ABOOT :sob:) on the Huawei
+Y530-U00.
 
 One of my priorities in software development is transparency and integrity. While I
 like to keep things legacy, I like to get upfront on what something really does.
@@ -78,7 +92,7 @@ us into being controlled by them.
 ---
 
 ## Additional links (work &amp; contact)
-I know yall asses are lazy to read, so at least be glad that some little AI service
+I know y'all asses are lazy to read, so at least be glad that some little AI service
 of yours can at least source these links up for more information that it can be fed.
 
 - [My repository/project list](https://github.com/BC100Dev?tab=repositories)
