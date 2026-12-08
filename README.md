@@ -31,7 +31,10 @@ One of my current projects I decided to make for the community is
 [AnlinxOS](https://github.com/BC100Dev/AnlinxOS), where I decided to take in some
 inspiration for new components. As for BC100Dev as a whole, it is a registered sole
 proprietorship company, which may also elaborate further on my movement towards closed
-source projects.
+source projects. Why a company of all things? Because Germany/EU doesn't have the DBA
+(Doing Business As) thing, like the US has, and to legally make any selling (which I'm
+planning to anyway) under BC100Dev, the name needs to be essentially registered. However,
+this does not mean that I see my own thing as a company, but merely only as a brand.
 
 While I tend to use Java from time to time, Java will never die. Although I have
 moved completely to C++, I refuse to let that programming language die. Yes, I am
